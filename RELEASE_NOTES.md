@@ -1,3 +1,7 @@
+## 12/27/26
+Fixes to the agent with knowledge base example
+- [Solar Panel Agent](/examples/agents/agent_with_knowledge_base_integration/): fixed the helper import, replaced models that have reached end of life, and added a clean-up section
+
 ## 5/20/25
 Fixes to bedrock_agent_helper.py
 - Minor fix to reference formatting to avoid sometimes clipping final character in description
